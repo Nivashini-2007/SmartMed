@@ -1,0 +1,6 @@
+{
+  "name": "SmartMed",
+  "description": "SmartMed – Intelligent Medication Adherence Monitoring, Risk Prediction and Caregiver Decision Support System (Part 1 Core)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
